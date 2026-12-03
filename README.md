@@ -1,3 +1,5 @@
+
+
 # CrawlDock - Web Search MCP Server
 
 A comprehensive Model Context Protocol (MCP) server that provides web search capabilities for any MCP-compliant applications including LM Studio, Claude Desktop, Ollama, Cursor.ai, and more. Features Google Custom Search API integration with DuckDuckGo and web scraping fallbacks, optimized for LLM consumption.
@@ -27,7 +29,7 @@ A comprehensive Model Context Protocol (MCP) server that provides web search cap
 
 1. **Clone and install dependencies:**
 ```bash
-git clone <repository-url>
+git clone https://github.com/arjunken/crawldock.git
 cd crawldock
 npm install
 ```
